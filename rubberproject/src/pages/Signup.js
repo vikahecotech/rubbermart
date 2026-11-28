@@ -217,7 +217,7 @@ function Signup() {
             </div>
 
             <div className={signupstyles.inputGroup}>
-              <label>Email</label>
+              <label>E-mail</label>
               <input
                 type="email"
                 name="email"
